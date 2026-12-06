@@ -127,7 +127,7 @@ function getProductCategory(name) {
 // PRODUCT DESCRIPTION
 function getProductDescription(name) {
     return name +
-        " is a quality product available at ShopEasy. " +
+        " is a quality product available at PrimeNext. " +
         "Shop online and enjoy a convenient shopping experience.";
 }
 
@@ -688,7 +688,7 @@ function setupCheckout() {
         );
 
         const order = {
-            orderId: "SE" + Date.now(),
+            orderId: "PN" + Date.now(),
             name: name,
             phone: phone,
             address: address,

@@ -1,0 +1,10 @@
+[build]
+  publish = "frontend"
+
+# Proxy /api/* requests to your deployed Render backend URL.
+# Update the "to" URL if your Render service URL differs.
+[[redirects]]
+  from = "/api/*"
+  to = "https://primenext-backend.onrender.com/api/:splat"
+  status = 200
+  force = true

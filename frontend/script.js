@@ -1,5 +1,12 @@
 
-const API_URL = "http://localhost:8080/api/products";
+const isLocalhost =
+    window.location.protocol === "file:" ||
+    window.location.hostname === "localhost" ||
+    window.location.hostname === "127.0.0.1";
+
+const API_URL = isLocalhost
+    ? "http://localhost:8080/api/products"
+    : "/api/products";
 const CART_KEY = "shopeasyCart";
 
 let allProducts = [];
